@@ -1,5 +1,5 @@
 // Package textmagic wraps the API for textmagic.com.
-package textmagic // import "vimagination.zapto.org/textmagic"
+package textmagic
 
 import (
 	"encoding/json"
